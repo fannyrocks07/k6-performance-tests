@@ -11,7 +11,7 @@ export const options = {
     { duration: '10s', target: 0 },
   ],
   
-  thresholds: { ...thresholds, http_req_duration: ['p(95)<2000'] },
+  thresholds: { ...thresholds, http_req_duration: ['p(95)<1000'] },
 };
 
 export default function () {
